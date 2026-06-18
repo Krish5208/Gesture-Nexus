@@ -128,14 +128,14 @@ Gesture-Nexus-AI/
 ---
 
 ## Author
-
-Krish Zalavadiya
-
-B.Tech Information Technology
-LDRP Institute of Technology and Research
-
+---
+Krish Zalavadiya     
+---
+B.Tech Information Technology   
+---
+LDRP Institute of Technology and Research 
+---
 GitHub: Krish5208
-
 ---
 
 
